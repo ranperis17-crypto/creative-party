@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro | Creative Party</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark"><div class="container">
+  <a class="navbar-brand d-flex align-items-center" href="index.html"><img src="img/logo-creative-party.webp" alt="Creative Party" class="brand-logo me-2">Creative Party</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto">
+    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li><li class="nav-item"><a class="nav-link active" href="registro.html">Registro</a></li><li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li><li class="nav-item"><a class="nav-link" href="multimedia.html">Multimedia</a></li>
+  </ul></div>
+</div></nav>
+<main class="section container">
+  <div class="form-panel mx-auto">
+    <h1 class="text-center">Registro de clientes</h1>
+    <p class="text-center text-muted">Completa el formulario para solicitar información sobre tu evento.</p>
+    <form id="formRegistro" novalidate>
+      <div class="mb-3"><label for="nombre" class="form-label">Nombre completo</label><input class="form-control" id="nombre" name="nombre" type="text" minlength="3" maxlength="80" required><div class="invalid-feedback">Escribe tu nombre (mínimo 3 caracteres).</div></div>
+      <div class="mb-3"><label for="correo" class="form-label">Correo electrónico</label><input class="form-control" id="correo" name="correo" type="email" required><div class="invalid-feedback">Ingresa un correo electrónico válido.</div></div>
+      <div class="mb-3"><label for="telefono" class="form-label">Teléfono</label><input class="form-control" id="telefono" name="telefono" type="tel" pattern="[0-9]{10}" inputmode="numeric" required><div class="form-text">Escribe 10 dígitos, sin espacios ni guiones.</div><div class="invalid-feedback">El teléfono debe contener exactamente 10 números.</div></div>
+      <div class="mb-3"><label for="evento" class="form-label">Tipo de evento</label><select class="form-select" id="evento" name="evento" required><option value="">Selecciona una opción</option><option>Cumpleaños</option><option>Evento infantil</option><option>Boda</option><option>Reunión familiar</option><option>Otro</option></select><div class="invalid-feedback">Selecciona el tipo de evento.</div></div>
+      <div class="mb-3"><label for="fecha" class="form-label">Fecha tentativa del evento</label><input class="form-control" id="fecha" name="fecha" type="date" required><div class="invalid-feedback">Selecciona una fecha válida.</div></div>
+      <div class="mb-3"><label for="contrasena" class="form-label">Contraseña (para esta demostración)</label><input class="form-control" id="contrasena" name="contrasena" type="password" minlength="8" required><div class="form-text">Mínimo 8 caracteres. No se almacena ni se envía a un servidor.</div><div class="invalid-feedback">La contraseña debe tener al menos 8 caracteres.</div></div>
+      <div class="form-check mb-3"><input class="form-check-input" id="acepto" type="checkbox" required><label class="form-check-label" for="acepto">Confirmo que mis datos son correctos.</label><div class="invalid-feedback">Debes marcar esta casilla.</div></div>
+      <button class="btn btn-primary w-100" type="submit">Validar registro</button>
+      <div id="mensajeRegistro" class="mt-3" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</main>
+<footer class="footer text-center py-4"><a href="index.html">Volver al inicio</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/script.js"></script>
+</body></html>
